@@ -1,0 +1,46 @@
+[
+    {
+        "timestamp": "Aggregated",
+        "type": "Brute Force Attempt",
+        "source_ip": "185.234.218.45",
+        "user": "Multiple (1 accounts including jdoe)",
+        "severity": "MEDIUM",
+        "description": "Detected 6 failed login attempts from a single source.",
+        "playbook": [
+            {
+                "action": "block_ip",
+                "command": "firewall-cmd --zone=public --add-rich-rule='rule family=ipv4 source address=185.234.218.45 reject'"
+            },
+            {
+                "action": "account_audit",
+                "command": "Get-ADUser -Identity '1 Users Targeted' -Properties LockedOut | Select-Object LockedOut"
+            },
+            {
+                "action": "threat_intel",
+                "command": "curl -X GET https://api.abuseipdb.com/api/v2/check?ipAddress=185.234.218.45"
+            }
+        ]
+    },
+    {
+        "timestamp": "Aggregated",
+        "type": "Brute Force Attempt",
+        "source_ip": "92.118.36.71",
+        "user": "Multiple (1 accounts including admin.svc)",
+        "severity": "MEDIUM",
+        "description": "Detected 6 failed login attempts from a single source.",
+        "playbook": [
+            {
+                "action": "block_ip",
+                "command": "firewall-cmd --zone=public --add-rich-rule='rule family=ipv4 source address=92.118.36.71 reject'"
+            },
+            {
+                "action": "account_audit",
+                "command": "Get-ADUser -Identity '1 Users Targeted' -Properties LockedOut | Select-Object LockedOut"
+            },
+            {
+                "action": "threat_intel",
+                "command": "curl -X GET https://api.abuseipdb.com/api/v2/check?ipAddress=92.118.36.71"
+            }
+        ]
+    }
+]

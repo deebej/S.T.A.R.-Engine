@@ -1,0 +1,122 @@
+[
+  {
+    "timestamp": "2025-03-10T09:58:12",
+    "event_type": "login_success",
+    "username": "asmith",
+    "source_ip": "10.0.1.15",
+    "host": "WIN-HR-02",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:01:04",
+    "event_type": "login_failed",
+    "username": "jdoe",
+    "source_ip": "185.234.218.45",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:01:20",
+    "event_type": "login_failed",
+    "username": "jdoe",
+    "source_ip": "185.234.218.45",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:01:37",
+    "event_type": "login_failed",
+    "username": "jdoe",
+    "source_ip": "185.234.218.45",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:01:55",
+    "event_type": "login_failed",
+    "username": "jdoe",
+    "source_ip": "185.234.218.45",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:02:13",
+    "event_type": "login_failed",
+    "username": "jdoe",
+    "source_ip": "185.234.218.45",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:02:31",
+    "event_type": "login_failed",
+    "username": "jdoe",
+    "source_ip": "185.234.218.45",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:04:48",
+    "event_type": "login_success",
+    "username": "jdoe",
+    "source_ip": "10.0.1.22",
+    "host": "WIN-USER-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:10:09",
+    "event_type": "login_failed",
+    "username": "admin.svc",
+    "source_ip": "92.118.36.71",
+    "host": "SRV-DC-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:10:25",
+    "event_type": "login_failed",
+    "username": "admin.svc",
+    "source_ip": "92.118.36.71",
+    "host": "SRV-DC-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:10:42",
+    "event_type": "login_failed",
+    "username": "admin.svc",
+    "source_ip": "92.118.36.71",
+    "host": "SRV-DC-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:10:58",
+    "event_type": "login_failed",
+    "username": "admin.svc",
+    "source_ip": "92.118.36.71",
+    "host": "SRV-DC-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:11:14",
+    "event_type": "login_failed",
+    "username": "admin.svc",
+    "source_ip": "92.118.36.71",
+    "host": "SRV-DC-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:11:29",
+    "event_type": "login_failed",
+    "username": "admin.svc",
+    "source_ip": "92.118.36.71",
+    "host": "SRV-DC-01",
+    "auth_method": "password"
+  },
+  {
+    "timestamp": "2025-03-10T10:20:01",
+    "event_type": "login_success",
+    "username": "cwhite",
+    "source_ip": "10.0.2.14",
+    "host": "WIN-FIN-03",
+    "auth_method": "mfa"
+  }
+]
